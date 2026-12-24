@@ -59,7 +59,7 @@ public Plugin myinfo =
 	name         = "Status Fixer",
 	author       = "zaCade + BotoX + Obus + .Rushaway",
 	description  = "Fixes the \"status\" command",
-	version      = "2.2.7",
+	version      = "2.2.8",
 	url          = "https://github.com/srcdslab/sm-plugin-Status"
 };
 
